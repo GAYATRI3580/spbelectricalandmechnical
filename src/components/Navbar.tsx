@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import spbLogo from "@/assets/spb-logo.png";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -19,7 +20,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
       <div className="container mx-auto px-4 flex items-center justify-between h-16">
         <a href="#home" className="flex items-center gap-2">
-          <Zap className="h-6 w-6 text-primary" />
+          <img src={spbLogo} alt="SPB Logo" className="h-10 w-10 object-contain" />
           <span className="font-heading text-sm md:text-base font-bold text-foreground tracking-wider">
             SPB <span className="text-primary">Electrical</span>
           </span>
