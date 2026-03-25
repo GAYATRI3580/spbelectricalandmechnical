@@ -17,7 +17,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <Zap className="h-6 w-6 text-primary" />
+              <img src={spbLogo} alt="SPB Logo" className="h-10 w-10 object-contain" />
               <span className="font-heading text-sm font-bold text-foreground tracking-wider">
                 SPB Electrical
               </span>
