@@ -2,11 +2,15 @@ import { motion } from "framer-motion";
 import clientHpcl from "@/assets/client-hpcl.png";
 import clientIocl from "@/assets/client-iocl.png";
 import clientPolycab from "@/assets/client-polycab.png";
+import clientPetronet from "@/assets/client-petronet.png";
+import clientMagnasoft from "@/assets/client-magnasoft.png";
 
 const clients = [
   { name: "HPCL", logo: clientHpcl },
   { name: "IOCL", logo: clientIocl },
   { name: "Polycab", logo: clientPolycab },
+  { name: "Petronet MHB Limited", logo: clientPetronet },
+  { name: "Magnasoft", logo: clientMagnasoft },
 ];
 
 const ClientsSection = () => {
