@@ -1,0 +1,75 @@
+import { Zap, Phone, Mail, MapPin } from "lucide-react";
+
+const quickLinks = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
+];
+
+const Footer = () => {
+  return (
+    <footer className="bg-card border-t border-border py-12">
+      <div className="container mx-auto px-4">
+        <div className="grid md:grid-cols-3 gap-8 mb-8">
+          {/* Brand */}
+          <div>
+            <div className="flex items-center gap-2 mb-3">
+              <Zap className="h-6 w-6 text-primary" />
+              <span className="font-heading text-sm font-bold text-foreground tracking-wider">
+                SPB Electrical
+              </span>
+            </div>
+            <p className="text-muted-foreground text-sm font-subheading">
+              Where Safety Meets Efficiency — Illuminating Your World
+            </p>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="font-heading text-xs font-semibold text-foreground tracking-wider mb-3">Quick Links</h4>
+            <div className="space-y-2">
+              {quickLinks.map((l) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  className="block text-muted-foreground text-sm hover:text-primary transition-colors font-subheading"
+                >
+                  {l.label}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Contact */}
+          <div>
+            <h4 className="font-heading text-xs font-semibold text-foreground tracking-wider mb-3">Contact Info</h4>
+            <div className="space-y-2 text-sm text-muted-foreground">
+              <div className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-primary" />
+                <a href="tel:+919515276581" className="hover:text-primary transition-colors">+91 9515276581</a>
+              </div>
+              <div className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-primary" />
+                <a href="mailto:spbelectric.1425@gmail.com" className="hover:text-primary transition-colors">spbelectric.1425@gmail.com</a>
+              </div>
+              <div className="flex items-start gap-2">
+                <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                <span>Hassan, Karnataka – 573201</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="electric-line w-full mb-6" />
+
+        <p className="text-center text-muted-foreground text-sm font-subheading">
+          © 2026 SPB Electrical and Mechanical Works. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
