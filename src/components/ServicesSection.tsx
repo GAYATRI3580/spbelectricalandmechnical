@@ -19,7 +19,7 @@ const services = [
   },
   {
     icon: Sun,
-    title: "Roof-Top Electrical Works",
+    title: "Roof-Top Solar installation/ Electrical Works",
     desc: "Electrical installations and maintenance for rooftop systems including solar installations.",
   },
   {
