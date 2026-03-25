@@ -6,21 +6,21 @@ import projectIndustrial from "@/assets/project-industrial.jpg";
 
 const projects = [
   {
-    name: "Solar Installation",
-    location: "Hassan",
+    name: "Roof-Top Solar Installation and Maintenance",
+    location: "Hassan,KARNATAKA",
     desc: "Solar rooftop electrical installation project including system wiring, panel integration, and testing.",
     image: projectSolar,
   },
   {
-    name: "ABC Electrical Project",
-    location: "Hassan",
-    desc: "Electrical distribution panel testing and commissioning for a commercial electrical setup.",
+    name: "Radar cabling and instruments installation",
+    location: "Hassan,KARNATAKA",
+    desc: "Radar cabling and instrument installation involves connecting cables and setting up instruments to ensure accurate signal transmission and smooth operation of radar systems.",
     image: projectPanel,
   },
   {
-    name: "EFG Electrical System Project",
-    location: "Hassan",
-    desc: "Industrial electrical maintenance and troubleshooting work including panel servicing.",
+    name: "250kva Dg installation at HPCL",
+    location: "Hassan,KARNATAKA",
+    desc: "Installed on RCC base with proper connections, earthing, and tested for safe operation.",
     image: projectIndustrial,
   },
 ];
