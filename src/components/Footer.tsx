@@ -1,4 +1,5 @@
-import { Zap, Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
+import spbLogo from "@/assets/spb-logo.png";
 
 const quickLinks = [
   { label: "Home", href: "#home" },
