@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import spbLogo from "@/assets/spb-logo.png";
 
 const navLinks = [
   { label: "Home", href: "#home" },
