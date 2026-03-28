@@ -6,6 +6,7 @@ import projectPanel from "@/assets/project-panel.jpg";
 import projectIndustrial from "@/assets/project-industrial.jpg";
 import projectElectricians from "@/assets/project-electricians.webp";
 import projectVfd from "@/assets/project-vfd.png";
+import projectFlpSwitch from "@/assets/project-flp-switch.jpeg";
 
 const projects = [
   {
@@ -42,7 +43,7 @@ const projects = [
     name: "Supply & Fixing of FLP-WP limit switch & Hooters at HPCL ",
     location: "Hassan,KARNATAKA",
     desc: "Sup & Inst of IP66 FLP-WP Proximetic limit switches for Tank dykes and localised field Hooter.",
-    image: projectIndustrial,
+    image: projectFlpSwitch,
   },
 ];
 
