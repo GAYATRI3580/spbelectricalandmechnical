@@ -13,7 +13,28 @@ const ContactSection = () => {
       toast.error("Please fill in all required fields.");
       return;
     }
-    toast.success("Thank you for your message! We will get back to you soon.");
+
+    const phoneNumber = "919515276581";
+    const emailId = "spbelectric.1425@gmail.com";
+
+    // Build message text
+    const msgParts = [
+      `Name: ${form.name.trim()}`,
+      form.phone.trim() ? `Phone: ${form.phone.trim()}` : "",
+      form.email.trim() ? `Email: ${form.email.trim()}` : "",
+      `Message: ${form.message.trim()}`,
+    ].filter(Boolean).join("\n");
+
+    // Open WhatsApp with pre-filled message
+    const waUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(msgParts)}`;
+    window.open(waUrl, "_blank");
+
+    // Also open mailto as fallback
+    const subject = encodeURIComponent(`Enquiry from ${form.name.trim()}`);
+    const body = encodeURIComponent(msgParts);
+    window.open(`mailto:${emailId}?subject=${subject}&body=${body}`, "_self");
+
+    toast.success("Redirecting to WhatsApp & Email. Thank you!");
     setForm({ name: "", phone: "", email: "", message: "" });
   };
 
