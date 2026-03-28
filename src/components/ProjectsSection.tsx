@@ -29,7 +29,7 @@ const projects = [
     name: "Deployment of Electricians at Hubli HPCL new IRD",
     location: "Hubli,KARNATAKA",
     desc: "Deployement of 3 Electricians & 1 Electrical supervisor for OSID Audit preparation at HPCL new IRD Hubli.",
-    image: projectSolar,
+    image: projectElectricians,
   },
   {
     name: "Repair of HSD VFD and Soft Starter at HPCL Hassan ",
