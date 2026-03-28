@@ -5,6 +5,7 @@ import projectSolar from "@/assets/project-solar.jpg";
 import projectPanel from "@/assets/project-panel.jpg";
 import projectIndustrial from "@/assets/project-industrial.jpg";
 import projectElectricians from "@/assets/project-electricians.webp";
+import projectVfd from "@/assets/project-vfd.png";
 
 const projects = [
   {
@@ -35,7 +36,7 @@ const projects = [
     name: "Repair of HSD VFD and Soft Starter at HPCL Hassan ",
     location: "Hassan,KARNATAKA",
     desc: "90KW VFD &zSoft starter servicing and repair of LS  XCB  PLC Checking at HPCL POL Terminal Hassan.",
-    image: projectPanel,
+    image: projectVfd,
   },
   {
     name: "Supply & Fixing of FLP-WP limit switch & Hooters at HPCL ",
