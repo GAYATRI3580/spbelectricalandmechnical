@@ -25,21 +25,21 @@ const projects = [
     image: projectIndustrial,
   },
   {
-    name: "HT/LT Panel Maintenance & Testing",
-    location: "Hassan,KARNATAKA",
-    desc: "Comprehensive HT/LT panel maintenance, testing, and commissioning services for industrial power distribution systems.",
+    name: "Deployment of Electricians at Hubli HPCL new IRD",
+    location: "Hubli,KARNATAKA",
+    desc: "Deployement of 3 Electricians & 1 Electrical supervisor for OSID Audit preparation at HPCL new IRD Hubli.",
     image: projectSolar,
   },
   {
-    name: "Electrical Wiring & Cabling Works",
+    name: "Repair of HSD VFD and Soft Starter at HPCL Hassan ",
     location: "Hassan,KARNATAKA",
-    desc: "Complete electrical wiring and cabling solutions for commercial and industrial facilities with safety compliance.",
+    desc: "90KW VFD &zSoft starter servicing and repair of LS  XCB  PLC Checking at HPCL POL Terminal Hassan.",
     image: projectPanel,
   },
   {
-    name: "Transformer Installation & Commissioning",
+    name: "Supply & Fixing of FLP-WP limit switch & Hooters at HPCL ",
     location: "Hassan,KARNATAKA",
-    desc: "Installation, commissioning, and maintenance of power transformers for reliable energy distribution infrastructure.",
+    desc: "Sup & Inst of IP66 FLP-WP Proximetic limit switches for Tank dykes and localised field Hooter.",
     image: projectIndustrial,
   },
 ];
