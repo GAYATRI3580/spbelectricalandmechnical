@@ -18,9 +18,9 @@ const projects = [
     image: projectPanel,
   },
   {
-    name: "250kva Dg installation at HPCL",
+    name: "250kva DG Instln,Relay Repair and Fuses Supply  at HPCL",
     location: "Hassan,KARNATAKA",
-    desc: "Installed on RCC base with proper connections, earthing, and tested for safe operation.",
+    desc: "Instln and Commissioning of 250Kva DG with AMF/ATS Panel retrofitting for plant emergency system HPCL .ABB 11KV VCB Numerical relay rectification/calibration Autocad Electrical SLD Modification ",
     image: projectIndustrial,
   },
 ];
