@@ -4,6 +4,7 @@ import { useState } from "react";
 import projectSolar from "@/assets/project-solar.jpg";
 import projectPanel from "@/assets/project-panel.jpg";
 import projectIndustrial from "@/assets/project-industrial.jpg";
+import projectElectricians from "@/assets/project-electricians.webp";
 
 const projects = [
   {
