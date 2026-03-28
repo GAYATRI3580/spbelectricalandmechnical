@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { MapPin } from "lucide-react";
+import { MapPin, ChevronLeft, ChevronRight } from "lucide-react";
+import { useState } from "react";
 import projectSolar from "@/assets/project-solar.jpg";
 import projectPanel from "@/assets/project-panel.jpg";
 import projectIndustrial from "@/assets/project-industrial.jpg";
@@ -23,9 +24,33 @@ const projects = [
     desc: "Instln and Commissioning of 250Kva DG with AMF/ATS Panel retrofitting for plant emergency system HPCL .ABB 11KV VCB Numerical relay rectification/calibration Autocad Electrical SLD Modification ",
     image: projectIndustrial,
   },
+  {
+    name: "HT/LT Panel Maintenance & Testing",
+    location: "Hassan,KARNATAKA",
+    desc: "Comprehensive HT/LT panel maintenance, testing, and commissioning services for industrial power distribution systems.",
+    image: projectSolar,
+  },
+  {
+    name: "Electrical Wiring & Cabling Works",
+    location: "Hassan,KARNATAKA",
+    desc: "Complete electrical wiring and cabling solutions for commercial and industrial facilities with safety compliance.",
+    image: projectPanel,
+  },
+  {
+    name: "Transformer Installation & Commissioning",
+    location: "Hassan,KARNATAKA",
+    desc: "Installation, commissioning, and maintenance of power transformers for reliable energy distribution infrastructure.",
+    image: projectIndustrial,
+  },
 ];
 
+const ITEMS_PER_PAGE = 3;
+
 const ProjectsSection = () => {
+  const [page, setPage] = useState(0);
+  const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
+  const currentProjects = projects.slice(page * ITEMS_PER_PAGE, (page + 1) * ITEMS_PER_PAGE);
+
   return (
     <section id="projects" className="py-20 bg-card">
       <div className="container mx-auto px-4">
@@ -42,12 +67,11 @@ const ProjectsSection = () => {
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {projects.map((p, i) => (
+          {currentProjects.map((p, i) => (
             <motion.div
-              key={i}
+              key={page * ITEMS_PER_PAGE + i}
               initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: i * 0.15 }}
               className="group rounded-lg overflow-hidden electric-border card-hover bg-background"
             >
@@ -73,6 +97,36 @@ const ProjectsSection = () => {
             </motion.div>
           ))}
         </div>
+
+        {totalPages > 1 && (
+          <div className="flex items-center justify-center gap-4 mt-8">
+            <button
+              onClick={() => setPage((p) => Math.max(0, p - 1))}
+              disabled={page === 0}
+              className="p-2 rounded-full bg-primary/10 text-primary hover:bg-primary/20 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+            >
+              <ChevronLeft className="h-5 w-5" />
+            </button>
+            <div className="flex gap-2">
+              {Array.from({ length: totalPages }).map((_, i) => (
+                <button
+                  key={i}
+                  onClick={() => setPage(i)}
+                  className={`w-2.5 h-2.5 rounded-full transition-colors ${
+                    i === page ? "bg-primary" : "bg-muted-foreground/30 hover:bg-muted-foreground/50"
+                  }`}
+                />
+              ))}
+            </div>
+            <button
+              onClick={() => setPage((p) => Math.min(totalPages - 1, p + 1))}
+              disabled={page === totalPages - 1}
+              className="p-2 rounded-full bg-primary/10 text-primary hover:bg-primary/20 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+            >
+              <ChevronRight className="h-5 w-5" />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
