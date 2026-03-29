@@ -11,6 +11,15 @@ const quickLinks = [
 ];
 
 const Footer = () => {
+  const [views, setViews] = useState(0);
+
+  useEffect(() => {
+    const key = "spb_view_count";
+    const count = parseInt(localStorage.getItem(key) || "0", 10) + 1;
+    localStorage.setItem(key, String(count));
+    setViews(count);
+  }, []);
+
   return (
     <footer className="bg-card border-t border-border py-12">
       <div className="container mx-auto px-4">
