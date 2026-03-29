@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import galleryTools from "@/assets/gallery-tools.jpg";
 import galleryControlPanel from "@/assets/gallery-control-panel.jpg";
-import galleryPower from "@/assets/gallery-power.jpg";
+
 import galleryElectrician from "@/assets/gallery-electrician.jpg";
 import gallerySolar from "@/assets/gallery-solar.jpg";
 import galleryBreaker from "@/assets/gallery-breaker.jpg";
@@ -11,7 +11,7 @@ import galleryBreaker from "@/assets/gallery-breaker.jpg";
 const images = [
   { src: galleryTools, alt: "Electrical tools and multimeters", tall: true },
   { src: galleryControlPanel, alt: "Industrial control panel" },
-  { src: galleryPower, alt: "Power distribution system" },
+  
   { src: galleryElectrician, alt: "Electrician installing cables", tall: true },
   { src: gallerySolar, alt: "Solar panel installation" },
   { src: galleryBreaker, alt: "Circuit breaker panel board" },
