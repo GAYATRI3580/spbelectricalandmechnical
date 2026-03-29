@@ -75,9 +75,15 @@ const Footer = () => {
 
         <div className="electric-line w-full mb-6" />
 
-        <p className="text-center text-muted-foreground text-sm font-subheading">
-          © 2026 SPB Electrical and Mechanical Works. All Rights Reserved.
-        </p>
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p className="text-muted-foreground text-sm font-subheading">
+            © 2026 SPB Electrical and Mechanical Works. All Rights Reserved.
+          </p>
+          <div className="flex items-center gap-1.5 text-muted-foreground text-sm font-subheading">
+            <Eye className="h-4 w-4 text-primary" />
+            <span>{views.toLocaleString()} views</span>
+          </div>
+        </div>
       </div>
     </footer>
   );
