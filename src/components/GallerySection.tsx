@@ -11,7 +11,7 @@ import galleryBreaker from "@/assets/gallery-breaker.jpg";
 const images = [
   { src: galleryTools, alt: "Electrical tools and multimeters", tall: true },
   { src: galleryControlPanel, alt: "Industrial control panel" },
-  { src: galleryPower, alt: "Power distribution system" },
+  
   { src: galleryElectrician, alt: "Electrician installing cables", tall: true },
   { src: gallerySolar, alt: "Solar panel installation" },
   { src: galleryBreaker, alt: "Circuit breaker panel board" },
