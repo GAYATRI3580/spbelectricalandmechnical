@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import galleryTools from "@/assets/gallery-tools.jpg";
 import galleryControlPanel from "@/assets/gallery-control-panel.jpg";
-import galleryPower from "@/assets/gallery-power.jpg";
+
 import galleryElectrician from "@/assets/gallery-electrician.jpg";
 import gallerySolar from "@/assets/gallery-solar.jpg";
 import galleryBreaker from "@/assets/gallery-breaker.jpg";
