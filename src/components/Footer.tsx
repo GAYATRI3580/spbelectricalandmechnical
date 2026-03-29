@@ -1,4 +1,5 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Eye } from "lucide-react";
+import { useEffect, useState } from "react";
 import spbLogo from "@/assets/spb-logo.png";
 
 const quickLinks = [
@@ -10,6 +11,15 @@ const quickLinks = [
 ];
 
 const Footer = () => {
+  const [views, setViews] = useState(0);
+
+  useEffect(() => {
+    const key = "spb_view_count";
+    const count = parseInt(localStorage.getItem(key) || "0", 10) + 1;
+    localStorage.setItem(key, String(count));
+    setViews(count);
+  }, []);
+
   return (
     <footer className="bg-card border-t border-border py-12">
       <div className="container mx-auto px-4">
@@ -65,9 +75,15 @@ const Footer = () => {
 
         <div className="electric-line w-full mb-6" />
 
-        <p className="text-center text-muted-foreground text-sm font-subheading">
-          © 2026 SPB Electrical and Mechanical Works. All Rights Reserved.
-        </p>
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p className="text-muted-foreground text-sm font-subheading">
+            © 2026 SPB Electrical and Mechanical Works. All Rights Reserved.
+          </p>
+          <div className="flex items-center gap-1.5 text-muted-foreground text-sm font-subheading">
+            <Eye className="h-4 w-4 text-primary" />
+            <span>{views.toLocaleString()} views</span>
+          </div>
+        </div>
       </div>
     </footer>
   );
