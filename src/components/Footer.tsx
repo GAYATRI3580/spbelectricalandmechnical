@@ -28,8 +28,8 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-2 mb-3">
               <img src={spbLogo} alt="SPB Logo" className="h-10 w-10 object-contain" />
-              <span className="font-heading text-sm font-bold text-foreground tracking-wider">
-                SPB Electrical
+              <span className="font-heading text-sm font-bold text-foreground tracking-wider whitespace-pre-line">
+                SPB Electrical & Mechanical Works\n\n\n\n\n\n
               </span>
             </div>
             <p className="text-muted-foreground text-sm font-subheading">
