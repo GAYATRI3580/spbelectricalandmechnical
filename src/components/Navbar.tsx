@@ -21,8 +21,8 @@ const Navbar = () => {
       <div className="container mx-auto px-4 flex items-center justify-between h-16">
         <a href="#home" className="flex items-center gap-2">
           <img src={spbLogo} alt="SPB Logo" className="h-10 w-10 object-contain" />
-          <span className="font-heading text-sm md:text-base font-bold text-foreground tracking-wider whitespace-pre-line">
-            SPB Electrical & Mechanical works\n
+          <span className="font-heading text-sm md:text-base font-bold text-foreground tracking-wider">
+            SPB Electrical & Mechanical works
           </span>
         </a>
 
